@@ -1,10 +1,8 @@
-# Tokenizer benchmark
-
-## Test conditions
+# Test conditions
 * Debug mode, no optimizations
 * ArchLinux x86_64
 
-### LSCPU
+## LSCPU
 ```
 Architecture:          x86_64
 CPU(s):                4
@@ -18,7 +16,7 @@ L2 cache:              512K
 L3 cache:              6144K
 ```
 
-##Results
+# Results
 |Tokenizer version|Compiler|Compiler version|identifiers|integers|floats|floats_exp|strings|chars|others|
 |---|---|---|---|---|---|---|---|---|---|
 |0.1.0||||||||||
