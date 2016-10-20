@@ -1,10 +1,25 @@
-## Test conditions
-* Release mode, -O3
+# Test conditions
+* Release mode: `-O3 -DNDEBUG`
 
-### Setup 1
+# Results
+|Commit|Setup|Compiler|identifiers|integers|floats|floats_exp|strings|chars|others|
+|---|---|---|---|---|---|---|---|---|---|---|
+|[b16d16a](https://github.com/shard-lang/shard/tree/b16d16a)|[1](#setup-1)|GCC 6.2.1|930 ns|4364 ns|6707 ns|7000 ns|486 ns|471 ns|1615 ns|
+|[655842a](https://github.com/shard-lang/shard/tree/655842a)|[1](#setup-1)|GCC 6.2.1|902 ns|572 ns|804 ns|1008 ns|485 ns|474 ns|1632 ns|
+|[50e2063](https://github.com/shard-lang/shard/tree/50e2063)|[1](#setup-1)|GCC 6.2.1|863 ns|550 ns|777 ns|1011 ns|461 ns|463 ns|1484 ns|
+
+# Notes
+
+* [b16d16a](https://github.com/shard-lang/shard/tree/b16d16a) - First version
+* [655842a](https://github.com/shard-lang/shard/tree/655842a) - Removed stream for parsing numbers
+* [50e2063](https://github.com/shard-lang/shard/tree/50e2063) - Iterator functions made inline
+
+# Setups
+## Setup #1
 
 * ArchLinux x86_64
-* lscpu
+
+### lscpu
 
 ```
 Architecture:          x86_64
@@ -19,10 +34,11 @@ L2 cache:              512K
 L3 cache:              6144K
 ```
 
-### Setup 2
+## Setup #2
 
 * ArchLinux x86_64
-* lscpu
+
+### lscpu
 
 ```
 Architecture:          x86_64
@@ -36,15 +52,23 @@ L1i cache:             32K
 L2 cache:              2048K
 ```
 
-## Results
-|Tokenizer version|Setup|Compiler|identifiers|integers|floats|floats_exp|strings|chars|others|
-|---|---|---|---|---|---|---|---|---|---|---|
-|b16d16a3c624caf7|1|GCC 6.2.1|930 ns|4364 ns|6707 ns|7000 ns|486 ns|471 ns|1615 ns|
-|655842a40c10d9c6|1|GCC 6.2.1|902 ns|572 ns|804 ns|1008 ns|485 ns|474 ns|1632 ns|
-|50e2063bd6a86f6b|1|GCC 6.2.1|863 ns|550 ns|777 ns|1011 ns|461 ns|463 ns|1484 ns|
+## Setup #3
 
-## Notes
+* Linux Mint 18 x86_64
 
-* b16d16a3c624caf7 - First version
-* 655842a40c10d9c6 - Removed stream for parsing numbers
-* 50e2063bd6a86f6b - Iterator functions made inline
+### lscpu
+
+```
+Architecture:          x86_64
+CPU(s):                4
+Thread(s) per core:    2
+Core(s) per socket:    2
+Model name:            Intel(R) Core(TM) i5-3340M CPU @ 2.70GHz
+CPU MHz:               2579.976
+CPU max MHz:           3400.0000
+CPU min MHz:           1200.0000
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              256K
+L3 cache:              3072K
+```
