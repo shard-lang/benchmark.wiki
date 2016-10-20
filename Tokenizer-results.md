@@ -1,5 +1,5 @@
 ## Test conditions
-* Debug mode, no optimizations
+* Release mode, full optimizations
 * ArchLinux x86_64
 
 ### LSCPU
