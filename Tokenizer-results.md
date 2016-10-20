@@ -19,6 +19,23 @@ L2 cache:              512K
 L3 cache:              6144K
 ```
 
+### Setup 2
+
+* ArchLinux x86_64
+* lscpu
+
+```
+Architecture:          x86_64
+CPU(s):                2
+Thread(s) per core:    1
+Model name:            Intel(R) Core(TM)2 Duo CPU T5470
+CPU max MHz:           1600.0000
+CPU min MHz:           800.0000
+L1d cache:             32K
+L1i cache:             32K
+L2 cache:              2048K
+```
+
 ## Results
 |Tokenizer version|Setup|Compiler|identifiers|integers|floats|floats_exp|strings|chars|others|
 |---|---|---|---|---|---|---|---|---|---|---|
