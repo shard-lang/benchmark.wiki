@@ -1,3 +1,5 @@
 Welcome to the benchmark wiki!
 
-TODO: rozcestník
+Browse different benchmarks here.
+
+[Tokenizer](https://github.com/shard-lang/benchmark/wiki/Tokenizer-results)
