@@ -8,6 +8,7 @@
 |[655842a](https://github.com/shard-lang/shard/tree/655842a)|[1](#setup-1)|GCC 6.2.1|902 ns|572 ns|804 ns|1008 ns|485 ns|474 ns|1632 ns|
 |[50e2063](https://github.com/shard-lang/shard/tree/50e2063)|[1](#setup-1)|GCC 6.2.1|863 ns|550 ns|777 ns|1011 ns|461 ns|463 ns|1484 ns|
 |[0cbb504](https://github.com/shard-lang/shard/tree/0cbb504)|[1](#setup-1)|GCC 6.2.1|853 ns|377 ns|622 ns|878 ns|464 ns|417 ns|1430 ns|
+|[cf90031](https://github.com/shard-lang/shard/tree/cf90031)|[1](#setup-1)|GCC 6.2.1|794 ns|430 ns|676 ns|902 ns|514 ns|451 ns|1613 ns|
 |[655842a](https://github.com/shard-lang/shard/tree/655842a)|[3](#setup-3)|GCC 5.4.0|730 ns|437 ns|592 ns|747 ns|373 ns|401 ns|1672 ns|
 |[50e2063](https://github.com/shard-lang/shard/tree/50e2063)|[3](#setup-3)|GCC 5.4.0|875 ns|421 ns|657 ns|819 ns|385 ns|363 ns|1587 ns|
 
